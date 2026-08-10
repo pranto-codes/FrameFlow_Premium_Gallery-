@@ -21,3 +21,5 @@ npm run build
 ```
 
 The supplied CV is included at `public/cv.pdf`.
+
+Live Link : https://frame-flow-premium-gallery-ix6y.vercel.app/
