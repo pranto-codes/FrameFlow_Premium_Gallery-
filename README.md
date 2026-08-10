@@ -23,3 +23,4 @@ npm run build
 The supplied CV is included at `public/cv.pdf`.
 
 Live Link : https://frame-flow-premium-gallery-ix6y.vercel.app/
+Video : https://github.com/pranto-codes/FrameFlow_Premium_Gallery-/issues/1#issue-5107386259
